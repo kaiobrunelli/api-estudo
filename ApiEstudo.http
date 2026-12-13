@@ -1,0 +1,26 @@
+@ApiEstudo_HostAddress = http://localhost:5222
+
+GET {{ApiEstudo_HostAddress}}/api/pedidos
+Accept: application/json
+
+###
+
+GET {{ApiEstudo_HostAddress}}/api/pedidos?cliente=ana&status=Pago&valorMinimo=100
+Accept: application/json
+
+###
+
+GET {{ApiEstudo_HostAddress}}/api/pedidos/3
+Accept: application/json
+
+###
+
+GET {{ApiEstudo_HostAddress}}/api/pedidos/999
+Accept: application/json
+
+###
+
+GET {{ApiEstudo_HostAddress}}/api/pedidos/resumo-por-cliente
+Accept: application/json
+
+###
