@@ -1,4 +1,4 @@
-@ApiEstudo_HostAddress = http://localhost:5222
+@ApiEstudo_HostAddress = http://localhost:5224
 
 GET {{ApiEstudo_HostAddress}}/api/pedidos
 Accept: application/json
